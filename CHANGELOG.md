@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.9 — 2026-11-03
+
+影响面：memo-ankitransfer(README.md, references/satellites.md)
+
+### 变更
+
+- MEMO-ANKITRANSFER: 系列清单更新为墨兰迪 Memo-Canvas。
+
 ## v1.1.8 — 2026-10-30
 
 影响面：memo-ankitransfer(README.md, references/satellites.md)
