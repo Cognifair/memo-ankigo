@@ -11,7 +11,7 @@
 ```json
 {
   "schema": 1,
-  "skill_id": "memo-ankitransfer",
+  "skill_id": "memo-ankigo",
   "auto_check": false,
   "throttle_hours": 24,
   "allowed_version_hosts": [
@@ -57,14 +57,14 @@
       "version_url": "https://raw.githubusercontent.com/Cognifair/memo-canvas/main/version.json"
     },
     {
-      "id": "memo-txtimporter",
-      "name": "墨记文档导入 Memo-Txtimporter",
+      "id": "memo-txt",
+      "name": "墨记文档导入 Memo-TXT",
       "capability": "TXT 容器格式、分卡校验与图片回填",
       "install_source": "github_public_repository",
-      "repository_url": "https://github.com/Cognifair/memo-txtimporter",
+      "repository_url": "https://github.com/Cognifair/memo-txt",
       "repository_branch": "main",
       "marketplace_listing": null,
-      "version_url": "https://raw.githubusercontent.com/Cognifair/memo-txtimporter/main/version.json"
+      "version_url": "https://raw.githubusercontent.com/Cognifair/memo-txt/main/version.json"
     },
     {
       "id": "memo-qahelper",

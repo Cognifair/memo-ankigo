@@ -1,8 +1,8 @@
-# 迁墨 Memo-Ankitransfer
+# 迁墨 Memo-AnkiGo
 
 > 🌐 [墨卡大师 · 专业制卡工作流](https://moka-master.app.workbuddy.host/?sharecode=ZYHGDS4GEB)
 
-「**迁墨**」= 把 Anki 的图片挖空卡迁到墨墨。仓库名与调用标识仍是 `memo-ankitransfer`。
+「**迁墨**」= 把 Anki 的图片挖空卡迁到墨墨。仓库名与调用标识为 `memo-ankigo`。
 
 把 Anki 的图片挖空卡（原图 + 比例矩形遮罩）转成墨墨记忆卡原生图片遮罩（`.msk1`），生成位置预览，并可选择通过官方 OpenAPI 导入指定牌组。
 
@@ -29,15 +29,15 @@
 把本目录（或克隆后的仓库目录）放进技能目录，例如：
 
 ```text
-~/.agents/skills/memo-ankitransfer/
+~/.agents/skills/memo-ankigo/
 ```
 
-仓库根目录的 `version.json`（`id` / `version` / `updated_at`）是版本源：墨卡大师的支链检查会读 `https://raw.githubusercontent.com/Cognifair/memo-ankitransfer/main/version.json`，升版时与 `SKILL.md` 的 `metadata.version` 保持一致。
+仓库根目录的 `version.json`（`id` / `version` / `updated_at`）是版本源：墨卡大师的支链检查会读 `https://raw.githubusercontent.com/Cognifair/memo-ankigo/main/version.json`，升版时与 `SKILL.md` 的 `metadata.version` 保持一致。
 
 ## 快速开始
 
 ```bash
-cd memo-ankitransfer
+cd memo-ankigo
 
 # 1. 连接检查（没开 Anki 会自动打开）
 python -X utf8 scripts/transfer.py doctor
@@ -109,7 +109,7 @@ python -X utf8 -m unittest discover -s tests -v
 | [墨卡大师 Memo-Cardest](https://github.com/Cognifair/memo-cardest) | 核心制卡：知识拆解、题型、正文语法与牌组操作 |
 | [Memo-MinerUOCR](https://github.com/Cognifair/memo-mineruocr) | 扫描件与大 PDF 识别、拆分并合并 Markdown |
 | [墨兰迪 Memo-Canvas](https://github.com/Cognifair/memo-canvas) | 表格图片与 LaTeX array 表格制作，扫描图像高清化与忠实重绘 |
-| [墨记文档导入 Memo-Txtimporter](https://github.com/Cognifair/memo-txtimporter) | TXT 容器格式、分卡校验与图片回填 |
+| [墨记文档导入 Memo-TXT](https://github.com/Cognifair/memo-txt) | TXT 容器格式、分卡校验与图片回填 |
 | [Memo-QAhelper](https://github.com/Cognifair/memo-qahelper) | 墨墨记忆卡使用答疑（官方百科与论坛） |
 | [卡跳跳 Memo-CardLink](https://github.com/Cognifair/memo-cardlink) | 卡片单向跳转、双向互链与 Card 引用审计（原 Memo-Link） |
 <!-- memo-series:end -->
