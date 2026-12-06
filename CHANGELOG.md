@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.11 — 2026-12-06
+
+影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 统一 S0 系列同步入口到 `references/series-sync.md`，正式业务开场按该入口执行；离线备料与已完成 S0 的同一任务不重复触发。
+- 新增只读更新检查 `scripts/check_updates.py` 与测试，候选发现仍不自动安装、不执行远端内容。
+- 维护收尾接入 `maimemo-publisher` 的本地 Beta 升版与三端同步路由。
+
 ## v1.1.10 — 2026-11-04
 
 影响面：memo-ankigo(技能名称、调用示例与系列引用) / memo-ankigo / memo-txt

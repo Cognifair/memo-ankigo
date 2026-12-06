@@ -86,6 +86,16 @@
       "marketplace_listing": null,
       "version_url": "https://raw.githubusercontent.com/Cognifair/memo-cardlink/main/version.json"
     }
-  ]
+  ],
+  "series_self": {
+    "id": "memo-ankigo",
+    "name": "迁墨 Memo-AnkiGo",
+    "capability": "Anki 图片挖空转墨墨原生遮罩",
+    "install_source": "github_public_repository",
+    "repository_url": "https://github.com/Cognifair/memo-ankigo",
+    "repository_branch": "main",
+    "marketplace_listing": null,
+    "version_url": "https://raw.githubusercontent.com/Cognifair/memo-ankigo/main/version.json"
+  }
 }
 ```
