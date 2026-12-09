@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.1.12 — 2026-12-09
+
+影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 对齐系列同步框架：统一 S0 入口、更新检查与维护收尾路由。
+- 不改变 Anki 导入、图片遮罩和 OpenAPI 业务契约。
+
 ## v1.1.11 — 2026-12-06
 
 影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)

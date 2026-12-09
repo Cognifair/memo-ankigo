@@ -2,10 +2,10 @@
 name: memo-ankigo
 description: 迁墨 Memo-AnkiGo，直接连接本机 Anki（无需导出 apkg/CSV），把图片挖空卡的原图与矩形遮罩转成墨墨记忆卡原生图片遮罩，生成位置预览，并通过官方 OpenAPI 导入指定牌组。同组多矩形按原顺序拆成独立遮罩。用于 Anki 转墨墨、Anki 迁墨、图片遮盖迁移、Memo-AnkiGo；当前实测支持 Image/Masks/Mode 字段的 26讲义模板，不承诺支持所有 Image Occlusion 插件或迁移学习进度。
 metadata:
-  version: "1.1.11"
+  version: "1.1.12"
 ---
 
-# 迁墨 Memo-AnkiGo v1.1.11
+# 迁墨 Memo-AnkiGo v1.1.12
 
 **系列同步（S0）**：正式业务开场按 [系列同步](references/series-sync.md)；纯本地备料、校验、离线测试及已完成 S0 的同一任务不触发。
 
