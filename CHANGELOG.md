@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.1.15 — 2026-12-23
+
+影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 对齐 MC4 合并后的系列同步与更新检查：识别并入 MC4 的 TXT、停用独立 TXT 入口。
+- 更新清单/维护路由；不改变 Anki 迁移与图片遮罩业务契约。
+
+## v1.1.13-beta — 2026-12-23
+
+影响面：memo-ankigo(scripts/check_updates.py, scripts/test_check_updates.py, README.md, references/satellites.md)
+
+### 变更
+
+- 系列同步和新技能发现均跳过已并入 MC4 的 Memo-TXT，旧清单也不会重新推荐安装。
+- 更新系列清单，TXT 容器和官网导入由墨卡大师统一负责。
+
 ## v1.1.12 — 2026-12-09
 
 影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
