@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.1.16 — 2026-12-31
+
+影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/satellites.md, version.json)
+
+### 变更
+
+- OCR 支链更名 memo-mineruocr → memo-ocr，系列引用同步。
+- 不改变 Anki 迁移与图片遮罩业务契约。
+
 ## v1.1.15 — 2026-12-23
 
 影响面：memo-ankigo(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
